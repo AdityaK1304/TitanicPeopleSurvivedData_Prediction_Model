@@ -1,0 +1,8 @@
+README.md
+main.py
+pyproject.toml
+titanicpeoplesurviveddata_prediction_model.egg-info/PKG-INFO
+titanicpeoplesurviveddata_prediction_model.egg-info/SOURCES.txt
+titanicpeoplesurviveddata_prediction_model.egg-info/dependency_links.txt
+titanicpeoplesurviveddata_prediction_model.egg-info/requires.txt
+titanicpeoplesurviveddata_prediction_model.egg-info/top_level.txt
